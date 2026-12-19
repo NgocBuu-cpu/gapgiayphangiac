@@ -1,0 +1,6 @@
+{
+  "name": "Gấp giấy Phân giác",
+  "description": "Mô phỏng gấp giấy tam giác trực quan để khám phá đường phân giác bằng phép biến đổi hình học 3D chính xác trên SVG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
